@@ -1,0 +1,29 @@
+REVISI WEBSITE TKJ MUHI
+=======================
+
+Yang diperbaiki:
+- Menambahkan CSS responsif untuk layar desktop/laptop dan mempertahankan layout mobile.
+- Membatasi lebar konten pada layar besar agar tidak terlalu melebar.
+- Mengatur ulang fokus/crop foto ke bagian atas agar kepala subjek lebih aman dari potongan.
+- Menghapus klaim label "Dokumentasi Asli Lab TKJ Muhi" karena sumber foto pada ZIP ini belum dapat diverifikasi sebagai dokumentasi asli sekolah.
+- Mengaktifkan kembali zoom browser.
+
+Catatan penting:
+- ZIP awal hanya berisi 5 halaman HTML (index, kontak, kurikulum, prestasi, pendaftaran).
+- Foto masih menggunakan URL gambar eksternal dari Googleusercontent/Stitch; tidak ada file foto/video dokumentasi lokal di dalam ZIP.
+- Belum ada video dokumentasi yang tertanam di halaman.
+- Untuk memenuhi masukan guru soal dokumentasi asli, kirimkan foto/video asli lab TKJ dari sekolah atau tautan publik resmi sekolah. Jangan menyebut gambar saat ini sebagai dokumentasi asli sebelum diverifikasi.
+
+Cara mencoba:
+1. Ekstrak ZIP.
+2. Buka folder hasil ekstrak di VS Code.
+3. Buka index.html dengan browser.
+4. Uji tampilan di lebar desktop (mis. 1366px) dan mobile.
+
+- Menambahkan video YouTube yang dibagikan pengguna ke halaman beranda pada bagian Video Praktik TKJ (ID: LGdzgJoa31A). Tombol “Lihat Suasana Praktik (Video)” sekarang menggulir ke pemutar video tersebut.
+
+- Memperbaiki area gambar kartu kompetensi di beranda: gambar memakai contain, tanpa pengulangan, dan rasio 16:9 agar seluruh foto terlihat saat halaman diperbesar atau diperkecil.
+
+- Menambahkan foto dokumentasi praktik siswa: perakitan komputer, robotic programming, dan praktik fiber optik. Foto dimuat dari folder assets lokal.
+- Merapikan tampilan mobile/desktop: kartu kompetensi menjadi grid responsif pada desktop dan satu kolom pada mobile; area foto memakai contain agar seluruh gambar terlihat.
+- Menambahkan aturan responsif global agar gambar, video, dan iframe tidak meluber dari layar.
